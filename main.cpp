@@ -15,8 +15,8 @@ int main(){
     string ans(word.length(), '_');
 
     int misses=0;
-    vector<char> incorrect;//stores all the incorrect char guesses 
-    bool guess=false; //we can set the variable to either false or true but we should always resetit to its og value at the end of the loop
+    vector<char> incorrect;
+    bool guess=false; 
     char letter;
 
     while(word!=ans && misses<6){
@@ -39,7 +39,7 @@ int main(){
         }
         guess=false;
     }
-    
+    cout<<"\n"<<"hangman status: \n";
     dispmisses(misses);
     end(ans,word);
 
