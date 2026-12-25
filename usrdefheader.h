@@ -97,6 +97,6 @@ inline void end(string ans,string word){
     cout<<"\nguessed it right !";
   }
   else{
-    cout<<"\nXD pack it up ";
+    cout<<"\nXD you lose , pack it up ";
   }
 }
